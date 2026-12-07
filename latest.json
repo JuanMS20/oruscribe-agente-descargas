@@ -1,8 +1,8 @@
 {
-  "version": "0.8.7",
-  "notes": "0.8.7 endurece permisos, aísla conversaciones por usuario y organización, comparte el presupuesto de tokens y mejora la recuperación de Linux. Windows se publica sin certificado Authenticode por excepción explícita: puede mostrar editor desconocido y SmartScreen puede bloquear la instalación. El manifiesto está firmado con Ed25519 y los hashes se verifican.",
-  "windows": "https://github.com/JuanMS20/oruscribe-agente-descargas/releases/download/v0.8.7/Oruscribe.Agente.exe",
-  "sha256": "6ef38599a40a2c5ef54dcc1536fd5a63c7e3a8eddadacb41d5e235f1c27ca638",
-  "linux": "https://github.com/JuanMS20/oruscribe-agente-descargas/releases/download/v0.8.7/oruscribe-agente-0.8.7-linux-x86_64.tar.gz",
-  "linux_sha256": "4f9424259752ef89a2c98f2300849b650f7310f1fcb82c80190bf70804c4a79e"
+  "version": "0.9.0",
+  "notes": "Seguridad y aislamiento endurecidos (bash, read/write, conversaciones legacy explicitas, org-switch, Doorbell/Watch/OAuth), Linux glibc <= 2.35, arranque y UI mas rapidos. Backend: sin cambios. Aviso: binarios de Windows sin firma Authenticode (SmartScreen puede avisar de editor desconocido); se mantienen firma Ed25519 y SHA-256.",
+  "windows": "https://github.com/JuanMS20/oruscribe-agente-descargas/releases/download/v0.9.0/Oruscribe.Agente.exe",
+  "sha256": "f5f93a4fce7b4a834c9d4618fc6abd70d3f8428ee0eed5f1042aa778a1a118a2",
+  "linux": "https://github.com/JuanMS20/oruscribe-agente-descargas/releases/download/v0.9.0/oruscribe-agente-0.9.0-linux-x86_64.tar.gz",
+  "linux_sha256": "32b85a8890a329b558f534fbbdbcef39b0e9695894ed1cf97b598f7875073266"
 }
