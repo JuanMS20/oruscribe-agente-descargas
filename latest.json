@@ -1,8 +1,8 @@
 {
-  "version": "0.9.1",
-  "notes": "Auditoria de produccion 2026-12-07: 54 hallazgos corregidos (seguridad git/bash, integridad del diario, sesion, actualizacion y voz). Sin migracion de datos; backend sin cambios. Windows sin Authenticode por la misma limitacion del equipo que 0.9.0; se mantienen la firma Ed25519 y los hashes SHA-256.",
-  "windows": "https://github.com/JuanMS20/oruscribe-agente-descargas/releases/download/v0.9.1/Oruscribe.Agente.exe",
-  "sha256": "a006f2d7dbb90002e733c2dfd72590c00bc55301007f3e00a6102bc180f4aac2",
-  "linux": "https://github.com/JuanMS20/oruscribe-agente-descargas/releases/download/v0.9.1/oruscribe-agente-0.9.1-linux-x86_64.tar.gz",
-  "linux_sha256": "afbfa56373fb57346b940746d93d3b2b39e570d9a694e873f278a6ed408fb148"
+  "version": "0.9.2",
+  "notes": "Auditoria de produccion 2026-12-08: 41 hallazgos corregidos (bash/git, confinamiento de herramientas, sesion y secretos, actualizacion firmada, instalador y CI). Sin migracion de datos; backend sin cambios de contrato. Windows sin Authenticode por la misma limitacion del equipo que 0.9.0/0.9.1; se mantienen la firma Ed25519 y los hashes SHA-256.",
+  "windows": "https://github.com/JuanMS20/oruscribe-agente-descargas/releases/download/v0.9.2/Oruscribe.Agente.exe",
+  "sha256": "fce5967f0b1ee7983c92eac88021bee6eddea6266e584a42ac51642f6d0216fe",
+  "linux": "https://github.com/JuanMS20/oruscribe-agente-descargas/releases/download/v0.9.2/oruscribe-agente-0.9.2-linux-x86_64.tar.gz",
+  "linux_sha256": "b42e0b46db26c703a5857d2ea31a59c1f274bc4bbb22c46482e9b51de8f769f0"
 }
